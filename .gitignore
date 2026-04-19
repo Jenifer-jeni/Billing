@@ -1,0 +1,59 @@
+# ============================================================
+#  .gitignore — New Ragul Store Grocery Billing (C# .NET 8)
+# ============================================================
+
+# ----- Build output -----
+[Bb]in/
+[Oo]bj/
+out/
+
+# ----- Publish output (compiled standalone exe) -----
+publish/
+
+# ----- Visual Studio files -----
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# ----- Visual Studio Code -----
+.vscode/
+
+# ----- NuGet -----
+*.nupkg
+*.snupkg
+packages/
+!**/packages/build/
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# ----- Rider / JetBrains -----
+.idea/
+*.sln.iml
+
+# ----- Logs & temp files -----
+*.log
+*.tmp
+*.temp
+Thumbs.db
+Desktop.ini
+
+# ----- OS files -----
+.DS_Store
+ehthumbs.db
+
+# ----- Zip / archive files -----
+*.zip
+*.rar
+*.7z
+
+# ----- Database files (local MySQL dumps, sensitive) -----
+*.sql.bak
+*.mysqlbak
+
+# ----- Sensitive config (if you ever move connection string here) -----
+secrets.json
+appsettings.local.json
